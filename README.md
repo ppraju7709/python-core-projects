@@ -24,7 +24,7 @@ I am focusing on **learning Python by doing**, starting from the basics and grad
 ✔ Lists, Strings, Tuples, Sets, Dictionaries
 ✔ Functions and Modules
 ✔ Built-in Modules (`random`, `time`, `datetime`)
-✔ Object-Oriented Programming (OOP)
+✔ Object-Oriented Programming (OOP) and its libraries
 ✔ Data Structures & Algorithms (DSA)
 ✔ Mini Real-World Applications
 
@@ -33,12 +33,12 @@ I am focusing on **learning Python by doing**, starting from the basics and grad
 ## 📁 Repository Structure
 
 ```
-python-projects-journey/
+python-basictoadvance/
 │
 ├── 01-basics/                  # Basic Python concept
-├── 02-lists-strings-dicts/     # Data handling & collections
-├── 03-functions-modules/       # Modular programming
-├── 04-oop-projects/            # Class-based projects
+├── 02-functions/     # Modular Programming
+├── 03-oops/       # Class-Objects
+├── 04-libraries/            #  
 ├── 05-dsa-projects/            # DSA implementations
 ├── 06-real-world-projects/     # Practical mini applications
 │
@@ -80,12 +80,6 @@ Some projects are simple, some are challenging — all of them contribute to my 
 
 ---
 
-## 📈 Progress Status
-
-* Beginner → Intermediate (ongoing)
-* Projects are added regularly as I learn new concepts
-
----
 
 ## 🔗 Connect With Me
 
